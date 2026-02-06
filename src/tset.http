@@ -1,0 +1,9 @@
+### 게시글 작성 요청 (주방에 주문 넣기)
+POST http://52.79.180.164:8080/posts
+Content-Type: application/json
+
+{
+  "title": "박다은에게",
+  "content": "지금도 안보이면 그냥 할복함",
+  "writer": "김준범"
+}
