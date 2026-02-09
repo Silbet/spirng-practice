@@ -3,6 +3,7 @@ package com.example.demo.controller;
 import com.example.demo.domain.Post;
 import com.example.demo.repository.PostRepository;
 import java.util.List;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -54,5 +55,10 @@ public class PostController {
         }
 
         return repository.save(post);
+    }
+
+    @DeleteMapping("/{postId}")
+    public void delete(@PathVariable Long postId) {
+        repository.deleteById(postId);
     }
 }
