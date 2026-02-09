@@ -22,9 +22,9 @@ public class PostController {
     }
 
     @PostMapping
-    public String save(@RequestBody Post post) {
+    public Post save(@RequestBody Post post) {
         repository.save(post);
-        return "DB 저장 성공";
+        return post;
     }
 
     @GetMapping
