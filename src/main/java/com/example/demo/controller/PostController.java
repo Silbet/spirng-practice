@@ -1,7 +1,6 @@
 package com.example.demo.controller;
 
 import com.example.demo.domain.Post;
-import com.example.demo.repository.MemoryPostRepository;
 import com.example.demo.repository.PostRepository;
 import java.util.List;
 import org.springframework.web.bind.annotation.GetMapping;
